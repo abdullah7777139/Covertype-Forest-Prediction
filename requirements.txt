@@ -1,0 +1,11 @@
+# Python 3.13 (the notebooks were run with Python 3.13.14, recorded in the notebook metadata).
+# Library versions are intentionally not pinned: the notebooks do not record them,
+# so they could not be verified. Pin them from the environment that ran the notebooks.
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+tensorflow
+torch
+matplotlib
